@@ -1,0 +1,3 @@
+Bytes in file:	2217705472
+Name of file:	initialize
+Clear|Fuzzy:	3
